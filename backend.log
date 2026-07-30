@@ -11,3 +11,7 @@ INFO:     127.0.0.1:50767 - "POST /login HTTP/1.1" 200 OK
 🔍 User object: {'id': 1, 'username': 'admin', 'email': 'updated@example.com', 'password': '$2b$12$q94cdHyZwVpTlJH/Lo61feWuzDr.h5rgNMSR4SynK5TkKlVWhPTiC', 'first_name': 'Updated First Name', 'last_name': 'Updated Last Name', 'phone': '+1234567890', 'address': None, 'city': None, 'country': None, 'postal_code': None, 'role': 'admin', 'created_at': '2025-11-17 04:57:03'}
 🔍 User ID: 1
 INFO:     127.0.0.1:50784 - "POST /login HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15448]
