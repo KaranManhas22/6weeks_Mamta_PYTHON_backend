@@ -21,7 +21,7 @@ jobs:
           password: ${{secrets.PASSWORD}}
 
           script: |
-            cd /home/mamta/6weeks_Mamta_PYTHON_backend/
+            cd /home/ubuntu/6weeks_Mamta_PYTHON_backend/
             git pull origin main
             source venv/bin/activate
             pip install -r requirements.txt
